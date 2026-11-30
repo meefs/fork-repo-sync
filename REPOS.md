@@ -2,7 +2,6 @@
 ## Assembly
 - [meefs/MS-DOS](https://github.com/meefs/MS-DOS): The original sources of MS-DOS 1.25, 2.0, and 4.0 for reference purposes
 - [meefs/gb-asm-tutorial](https://github.com/meefs/gb-asm-tutorial): Learn to create games for the Game Boy using Assembly
-- [meefs/llm.asm](https://github.com/meefs/llm.asm): Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.
 
 ## Astro
 - [meefs/agentic-workflows-that-read-the-room](https://github.com/meefs/agentic-workflows-that-read-the-room): This is a GitHub Skills exercise on how to get started with Agentic Workflows where we will create simple use case to show the power of an Agentic Workflow
@@ -495,6 +494,7 @@
 - [meefs/llm-attacks](https://github.com/meefs/llm-attacks): Universal and Transferable Attacks on Aligned Language Models
 - [meefs/llm-engine](https://github.com/meefs/llm-engine): Scale LLM Engine public repository
 - [meefs/llm-sidechannel](https://github.com/meefs/llm-sidechannel): No description
+- [meefs/llm.asm](https://github.com/meefs/llm.asm): Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.
 - [meefs/loop-engineer-template](https://github.com/meefs/loop-engineer-template): Join the best AI Builder Community
 - [meefs/m3-agent](https://github.com/meefs/m3-agent): No description
 - [meefs/ma-database](https://github.com/meefs/ma-database): Institutional M&A intelligence platform. Relational deal database (DuckDB), regime detection, relative valuation analytics, sponsor behavioral profiling, and market imbalance signals. 90 real deals + synthetic extension. 6-tab Streamlit dashboard with strategic analyst-style memo generation. 124 tests, Codex audited.
