@@ -2,6 +2,7 @@
 ## Assembly
 - [meefs/MS-DOS](https://github.com/meefs/MS-DOS): The original sources of MS-DOS 1.25, 2.0, and 4.0 for reference purposes
 - [meefs/gb-asm-tutorial](https://github.com/meefs/gb-asm-tutorial): Learn to create games for the Game Boy using Assembly
+- [meefs/llm.asm](https://github.com/meefs/llm.asm): Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.
 
 ## Astro
 - [meefs/agentic-workflows-that-read-the-room](https://github.com/meefs/agentic-workflows-that-read-the-room): This is a GitHub Skills exercise on how to get started with Agentic Workflows where we will create simple use case to show the power of an Agentic Workflow
@@ -289,6 +290,7 @@
 - [meefs/ishkurs-guide-dataset](https://github.com/meefs/ishkurs-guide-dataset): Structured Data from Ishkur's Guide to Electronic Music. Working Mirror for v2.5 here: https://igorbrigadir.github.io/ishkurs-guide-dataset/
 - [meefs/llama-recipes](https://github.com/meefs/llama-recipes): Scripts for fine-tuning Meta Llama with composable FSDP & PEFT methods to cover single/multi-node GPUs. Supports default & custom datasets for applications such as summarization and Q&A. Supporting a number of candid inference solutions such as HF TGI, VLLM for local or cloud deployment. Demo apps to showcase Meta Llama for WhatsApp & Messenger.
 - [meefs/llms-txt](https://github.com/meefs/llms-txt): The /llms.txt file, helping language models use your website
+- [meefs/medgemma](https://github.com/meefs/medgemma): No description
 - [meefs/nano-banana-hackathon-kit](https://github.com/meefs/nano-banana-hackathon-kit): 🍌 The official starter kit for the Nano Banana Hackathon. Clone this repo to get building fast!
 - [meefs/openai-cookbook](https://github.com/meefs/openai-cookbook): Examples and guides for using the OpenAI API
 - [meefs/prompt-eng-interactive-tutorial](https://github.com/meefs/prompt-eng-interactive-tutorial): Anthropic's Interactive Prompt Engineering Tutorial
@@ -494,7 +496,6 @@
 - [meefs/llm-attacks](https://github.com/meefs/llm-attacks): Universal and Transferable Attacks on Aligned Language Models
 - [meefs/llm-engine](https://github.com/meefs/llm-engine): Scale LLM Engine public repository
 - [meefs/llm-sidechannel](https://github.com/meefs/llm-sidechannel): No description
-- [meefs/llm.asm](https://github.com/meefs/llm.asm): Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (32 KB) in 100% pure x86-64 NASM assembly. Zero C, zero libc, zero dependencies.
 - [meefs/loop-engineer-template](https://github.com/meefs/loop-engineer-template): Join the best AI Builder Community
 - [meefs/m3-agent](https://github.com/meefs/m3-agent): No description
 - [meefs/ma-database](https://github.com/meefs/ma-database): Institutional M&A intelligence platform. Relational deal database (DuckDB), regime detection, relative valuation analytics, sponsor behavioral profiling, and market imbalance signals. 90 real deals + synthetic extension. 6-tab Streamlit dashboard with strategic analyst-style memo generation. 124 tests, Codex audited.
