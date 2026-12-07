@@ -671,6 +671,7 @@
 ## TeX
 - [meefs/acousticbrainz-genre-dataset](https://github.com/meefs/acousticbrainz-genre-dataset): The AcousticBrainz Genre Dataset
 - [meefs/awesome-deep-learning-music](https://github.com/meefs/awesome-deep-learning-music): List of articles related to deep learning applied to music
+- [meefs/dsp-for-vibecoders](https://github.com/meefs/dsp-for-vibecoders): DSP for Vibecoders: Engineering Real-Time Audio Software with AI Coding Agents (44-page manual, PDF + LaTeX + Markdown)
 
 ## Text
 - [meefs/dns-blocklists](https://github.com/meefs/dns-blocklists): DNS-Blocklists: For a better internet - keep the internet clean!
