@@ -302,6 +302,7 @@
 - [meefs/stable-diffusion-webui-colab](https://github.com/meefs/stable-diffusion-webui-colab): Stable Difffusion webui Google Colab Notebooks
 
 ## Lean
+- [meefs/NoCompiler](https://github.com/meefs/NoCompiler): Not Only Compiler. A typed assembly framework for machine-code generation, optimization, and formal verification in Lean 4.
 - [meefs/formal-math](https://github.com/meefs/formal-math): No description
 - [meefs/lean4](https://github.com/meefs/lean4): Lean 4 programming language and theorem prover
 - [meefs/longfellow-zk](https://github.com/meefs/longfellow-zk): Implementation of the Google Zero-Knowledge library for Identity Protocols.
@@ -751,6 +752,7 @@
 - [meefs/onchainkit](https://github.com/meefs/onchainkit): React components and TypeScript utilities to help you build top-tier onchain apps.
 - [meefs/openlaunch](https://github.com/meefs/openlaunch): The free launchpad. Uniswap v4 token launches with zero platform fee and permanently locked liquidity, on Base and Robinhood Chain.
 - [meefs/page-agent](https://github.com/meefs/page-agent): JavaScript in-page GUI agent. Control web interfaces with natural language.
+- [meefs/planet-engine](https://github.com/meefs/planet-engine): Open 3D city engine for the browser: build cities and games on the BSV planet. Open BSV License.
 - [meefs/planttalk](https://github.com/meefs/planttalk): Give your houseplants a voice with ChatGPT.
 - [meefs/playwright-mcp](https://github.com/meefs/playwright-mcp): Playwright MCP server
 - [meefs/playwright](https://github.com/meefs/playwright): Playwright is a framework for Web Testing and Automation. It allows testing Chromium, Firefox and WebKit with a single API. 
