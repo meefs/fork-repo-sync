@@ -345,6 +345,7 @@
 ## Python
 - [meefs/ACE-Step](https://github.com/meefs/ACE-Step): ACE-Step: A Step Towards Music Generation Foundation Model
 - [meefs/AIComposer](https://github.com/meefs/AIComposer): AI Composer from Certora Labs
+- [meefs/AI_Audio](https://github.com/meefs/AI_Audio): Creative hacking on open AI audio models (Stable Audio 3 / SAME-L, MLX on Apple Silicon)
 - [meefs/AMT](https://github.com/meefs/AMT): Official code for "AMT: All-Pairs Multi-Field Transforms for Efficient Frame Interpolation" (CVPR2023)
 - [meefs/APT_REPORT](https://github.com/meefs/APT_REPORT): Interesting APT Report Collection And Some Special IOCs
 - [meefs/ASCILINE](https://github.com/meefs/ASCILINE): A high-performance, real-time ASCII video rendering engine. Streams binary-encoded frames via WebSockets for ultra-low latency, 30 FPS playback using HTML5 Canvas and requestAnimationFrame.
