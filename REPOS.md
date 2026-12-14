@@ -122,6 +122,7 @@
 - [meefs/SoundThread](https://github.com/meefs/SoundThread): Node based GUI for The Composers Desktop Project
 
 ## GLSL
+- [meefs/shader-skills](https://github.com/meefs/shader-skills): No description
 - [meefs/thebookofshaders](https://github.com/meefs/thebookofshaders): Step-by-step guide through the abstract and complex universe of Fragment Shaders.
 
 ## Go
@@ -202,7 +203,6 @@
 - [meefs/bsv-explorer](https://github.com/meefs/bsv-explorer): Simple, database-free, self-hosted Bitcoin blockchain explorer, via RPC. Built with Node.js, express, bootstrap-v4.
 - [meefs/claude-context-mode](https://github.com/meefs/claude-context-mode): Stop losing context to large outputs.
 - [meefs/claude-yank-patcher](https://github.com/meefs/claude-yank-patcher): tool to patch versions of claude-code to add ^Y (yank) functionality. 
-- [meefs/cryptowallet-cli](https://github.com/meefs/cryptowallet-cli): cw — a crypto wallet generator CLI tool for a lot of blockchains: Bitcoin, Ethereum, Base, Solana, SUI, TON, any EVM (L1/L2/L3) and many others
 - [meefs/cwe-sdk-javascript](https://github.com/meefs/cwe-sdk-javascript): A Common Weakness Enumeration (CWE) Node.js SDK compliant with MITRE / CAPEC
 - [meefs/cwe-tool](https://github.com/meefs/cwe-tool): A command line CWE discovery tool based on OWASP / CAPSEC database of Common Weakness Enumeration.
 - [meefs/dockertacos](https://github.com/meefs/dockertacos): Sample project involving docker and tacos 🌮
@@ -366,6 +366,7 @@
 - [meefs/CodeFormer](https://github.com/meefs/CodeFormer): [NeurIPS 2022] Towards Robust Blind Face Restoration with Codebook Lookup Transformer
 - [meefs/ComfyUI-PhotoMaker-Plus](https://github.com/meefs/ComfyUI-PhotoMaker-Plus): PhotoMaker for ComfyUI
 - [meefs/DEMON](https://github.com/meefs/DEMON): DEMON: Diffusion Engine for Musical Orchestrated Noise
+- [meefs/Decepticon](https://github.com/meefs/Decepticon): Autonomous Hacking Agent for Red Team
 - [meefs/Deep-Live-Cam](https://github.com/meefs/Deep-Live-Cam): real time face swap and one-click video deepfake with only a single image
 - [meefs/DeepCAD](https://github.com/meefs/DeepCAD): code for our ICCV 2021 paper "DeepCAD: A Deep Generative Network for Computer-Aided Design Models"
 - [meefs/DeepSpeed](https://github.com/meefs/DeepSpeed): DeepSpeed is a deep learning optimization library that makes distributed training and inference easy, efficient, and effective.
@@ -614,7 +615,6 @@
 - [meefs/ripgrep](https://github.com/meefs/ripgrep): ripgrep recursively searches directories for a regex pattern while respecting your gitignore
 - [meefs/rvm](https://github.com/meefs/rvm): RVM — The Virtual Machine Built for the Agentic Age, in Rust.
 - [meefs/sendme](https://github.com/meefs/sendme): A tool to send files and directories, based on iroh
-- [meefs/shader-skills](https://github.com/meefs/shader-skills): No description
 - [meefs/solana-stream](https://github.com/meefs/solana-stream): Solana Stream SDK
 - [meefs/starship](https://github.com/meefs/starship): ☄🌌️  The minimal, blazing-fast, and infinitely customizable prompt for any shell!
 - [meefs/steel](https://github.com/meefs/steel): Solana smart contract framework.
@@ -709,6 +709,7 @@
 - [meefs/cobold](https://github.com/meefs/cobold): telegram bot for downloading media, powered by cobalt
 - [meefs/codex-security](https://github.com/meefs/codex-security): SDKs and CLI for Codex Security
 - [meefs/conviction](https://github.com/meefs/conviction): No description
+- [meefs/cryptowallet-cli](https://github.com/meefs/cryptowallet-cli): cw — a crypto wallet generator CLI tool for a lot of blockchains: Bitcoin, Ethereum, Base, Solana, SUI, TON, any EVM (L1/L2/L3) and many others
 - [meefs/daydreams](https://github.com/meefs/daydreams): Daydreams is a set of tools for building agents for commerce
 - [meefs/defillama-server](https://github.com/meefs/defillama-server): Server for defillama
 - [meefs/devtools](https://github.com/meefs/devtools): LayerZero Endpoint V2 Examples and Developer Tooling
