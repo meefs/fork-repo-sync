@@ -55,6 +55,7 @@
 - [meefs/quiche](https://github.com/meefs/quiche): No description
 - [meefs/receiver-basecamp](https://github.com/meefs/receiver-basecamp): Listen-only Logos Basecamp module — discover & play decentralized radio over LogosMessaging (delivery_module). Works on the 268 build; the latest 295 hangs getClient (platform regression, logos-basecamp#150).
 - [meefs/risc0](https://github.com/meefs/risc0): RISC Zero is a zero-knowledge verifiable general computing platform based on zk-STARKs and the RISC-V microarchitecture.
+- [meefs/rocket](https://github.com/meefs/rocket): Rocket
 - [meefs/sentencepiece](https://github.com/meefs/sentencepiece): Unsupervised text tokenizer for Neural Network-based text generation.
 - [meefs/shadPS4](https://github.com/meefs/shadPS4): PS4 emulator for Windows,Linux,MacOS
 - [meefs/shapeml](https://github.com/meefs/shapeml): ShapeML is a rule- or grammar-based procedural 3D modeling framework.
@@ -602,6 +603,7 @@
 - [meefs/iroh](https://github.com/meefs/iroh): peer-2-peer that just works
 - [meefs/just](https://github.com/meefs/just): 🤖 Just a command runner
 - [meefs/kao](https://github.com/meefs/kao): Secure and cute desktop wallet for Ethereum.
+- [meefs/lambda_vm](https://github.com/meefs/lambda_vm): Minimalist, performant and auditable verifiable RISC-V vm written in Rust
 - [meefs/lambdaworks](https://github.com/meefs/lambdaworks): lambdaworks offers implementations for both SNARKs and STARKs provers, along with the flexibility to leverage their individual components for constructing customized SNARKs.
 - [meefs/loom](https://github.com/meefs/loom): if your name is not Geoffrey Huntley then do not use loom
 - [meefs/mxc](https://github.com/meefs/mxc): Policy-driven, layered isolation and containment 
@@ -817,6 +819,7 @@
 - [meefs/Pride-flag](https://github.com/meefs/Pride-flag): Pride flag featuring 74 individual LGBTQIA+ flags
 - [meefs/Quantum-Consciousness_Microtubules_Orch-OR](https://github.com/meefs/Quantum-Consciousness_Microtubules_Orch-OR): Consciousness and Quantum Theory: Stuart Hameroff, Roger Penrose
 - [meefs/SP_2025_Notes](https://github.com/meefs/SP_2025_Notes): No description
+- [meefs/SlowSampler2](https://github.com/meefs/SlowSampler2): An audio plugin for sample tuning and time stretching
 - [meefs/Smart-Contract-Auditor-Tools-and-Techniques](https://github.com/meefs/Smart-Contract-Auditor-Tools-and-Techniques): This repo contains a comprehensive list of smart contract auditor tools and techniques that can be utilized by both smart contract auditors and blockchain developers for developing secure smart contracts
 - [meefs/Step-3.7-Flash](https://github.com/meefs/Step-3.7-Flash): No description
 - [meefs/SuperPrompt](https://github.com/meefs/SuperPrompt): No description
