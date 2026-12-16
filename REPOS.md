@@ -98,7 +98,6 @@
 - [meefs/ffglitch-core](https://github.com/meefs/ffglitch-core): FFglitch - FFmpeg fork for glitching
 - [meefs/httpd](https://github.com/meefs/httpd): Mirror of Apache HTTP Server. Issues: http://issues.apache.org
 - [meefs/iris.c](https://github.com/meefs/iris.c): Flux 2 image generation model pure C inference
-- [meefs/ja4](https://github.com/meefs/ja4): JA4+ is a suite of network fingerprinting standards
 - [meefs/jenn3d](https://github.com/meefs/jenn3d): A Toy for Visualizing Coxeter Polytopes
 - [meefs/kryptoradio](https://github.com/meefs/kryptoradio): Bitcoin serialization and broadcasting tool (and more!)
 - [meefs/malady](https://github.com/meefs/malady): maldev obviously
@@ -307,6 +306,7 @@
 - [meefs/formal-math](https://github.com/meefs/formal-math): No description
 - [meefs/lean4](https://github.com/meefs/lean4): Lean 4 programming language and theorem prover
 - [meefs/longfellow-zk](https://github.com/meefs/longfellow-zk): Implementation of the Google Zero-Knowledge library for Identity Protocols.
+- [meefs/math](https://github.com/meefs/math): Mathematical preprints, Lean formalizations, and reproducible experiments.
 - [meefs/sparkle](https://github.com/meefs/sparkle): A type-safe, formally verifiable HDL compiler in Lean 4. Inspired by Clash, built for high-assurance hardware synthesis.
 - [meefs/sphincsminus](https://github.com/meefs/sphincsminus): Implementations of sphnics minus in python and lean
 
@@ -901,6 +901,7 @@
 - [meefs/GTFOBins.github.io](https://github.com/meefs/GTFOBins.github.io): GTFOBins is a curated list of Unix binaries that can be used to bypass local security restrictions in misconfigured systems
 
 ## Zeek
+- [meefs/ja4](https://github.com/meefs/ja4): JA4+ is a suite of network fingerprinting standards
 - [meefs/zeek-docs](https://github.com/meefs/zeek-docs): Documentation for Zeek
 
 ## Zig
