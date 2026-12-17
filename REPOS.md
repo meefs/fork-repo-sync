@@ -753,6 +753,7 @@
 - [meefs/modelcontextprotocol](https://github.com/meefs/modelcontextprotocol): Specification and documentation for the Model Context Protocol
 - [meefs/monorepo](https://github.com/meefs/monorepo): No description
 - [meefs/my-chat-agent](https://github.com/meefs/my-chat-agent): No description
+- [meefs/nodetool](https://github.com/meefs/nodetool): Creative AI Studio
 - [meefs/npm-public-api-mcp](https://github.com/meefs/npm-public-api-mcp): No description
 - [meefs/onchainkit](https://github.com/meefs/onchainkit): React components and TypeScript utilities to help you build top-tier onchain apps.
 - [meefs/openlaunch](https://github.com/meefs/openlaunch): The free launchpad. Uniswap v4 token launches with zero platform fee and permanently locked liquidity, on Base and Robinhood Chain.
