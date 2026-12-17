@@ -559,6 +559,7 @@
 - [meefs/timesfm](https://github.com/meefs/timesfm): TimesFM (Time Series Foundation Model) is a pretrained time-series foundation model developed by Google Research for time-series forecasting.
 - [meefs/tinygrad](https://github.com/meefs/tinygrad): You like pytorch? You like micrograd? You love tinygrad! ❤️ 
 - [meefs/tplmap](https://github.com/meefs/tplmap): Server-Side Template Injection and Code Injection Detection and Exploitation Tool
+- [meefs/tpu-runner](https://github.com/meefs/tpu-runner): tpu-runner is a job orchestrator designed to maximize utilization of your Google Cloud TPU allocation. It races capacity across TPU types and regions, assigns jobs efficiently, retries preempted jobs, minimizes inter-region transfer costs, prepares the workspace for new jobs, reuses local caches, and automatically scales capacity with demand.
 - [meefs/trailofbits-skills](https://github.com/meefs/trailofbits-skills): Trail of Bits Claude Code skills for security research, vulnerability detection, and audit workflows
 - [meefs/ultralytics](https://github.com/meefs/ultralytics): Ultralytics YOLO11 🚀
 - [meefs/universal-modder](https://github.com/meefs/universal-modder): Point Claude at any game. Skills, tools and the fal MCP that let Claude Code mod almost any PC game you own: recon, reverse engineering, fal-generated art/3D/audio, in-game testing, showcase videos.
