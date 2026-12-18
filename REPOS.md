@@ -717,6 +717,7 @@
 - [meefs/defillama-server](https://github.com/meefs/defillama-server): Server for defillama
 - [meefs/devtools](https://github.com/meefs/devtools): LayerZero Endpoint V2 Examples and Developer Tooling
 - [meefs/ditherQuest](https://github.com/meefs/ditherQuest): auto dither images in pleasing colors
+- [meefs/dpp-demonstrator](https://github.com/meefs/dpp-demonstrator): A Digital Product Passport Demonstrator built over IOTA technologies.
 - [meefs/eigent](https://github.com/meefs/eigent): Eigent: The Open Source Cowork Desktop to Unlock Your Exceptional Productivity.
 - [meefs/eliza](https://github.com/meefs/eliza): Open source agentic operating system
 - [meefs/emoji-encoder](https://github.com/meefs/emoji-encoder): No description
