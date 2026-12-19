@@ -436,6 +436,7 @@
 - [meefs/automated-prompt-engineering-from-scratch](https://github.com/meefs/automated-prompt-engineering-from-scratch): A repo with an automated prompt engineering workflow from scratch. It leverages the OPRO technique.
 - [meefs/autoresearch](https://github.com/meefs/autoresearch): AI agents running research on single-GPU nanochat training automatically
 - [meefs/awesome-llm-apps](https://github.com/meefs/awesome-llm-apps): Collection of awesome LLM apps with RAG using OpenAI, Anthropic, Gemini and opensource models.
+- [meefs/awesome-reverse-engineering](https://github.com/meefs/awesome-reverse-engineering): Curated reverse-engineering tools and learning resources for binaries, apps, firmware, formats, and protocols.
 - [meefs/bandit](https://github.com/meefs/bandit): Bandit is a tool designed to find common security issues in Python code.
 - [meefs/basic-pitch](https://github.com/meefs/basic-pitch): A lightweight yet powerful audio-to-MIDI converter with pitch bend detection
 - [meefs/binance-public-data](https://github.com/meefs/binance-public-data): Details on how to get Binance public data
@@ -513,6 +514,7 @@
 - [meefs/musescore4-chord-library-plugin](https://github.com/meefs/musescore4-chord-library-plugin): This is a plugin for MuseScore to make embedded libraries for chord diagrams.
 - [meefs/mxfp4-llm](https://github.com/meefs/mxfp4-llm): Official implementation for Training LLMs with MXFP4
 - [meefs/nerfstudio](https://github.com/meefs/nerfstudio): A collaboration friendly studio for NeRFs
+- [meefs/observer-patch-holography](https://github.com/meefs/observer-patch-holography): Observer Patch Holography (OPH): a formal, rigorous mathematical description of a Universe that creates itself without violating consistency. Observers are fundamental, objective reality is the quotient of intersubjective agreement.
 - [meefs/ofac-naughtylist](https://github.com/meefs/ofac-naughtylist): Free-range, organic, locally-sourced sanctions data. OFAC's naughty list, parsed daily so you don't have to pay providers.
 - [meefs/ollm](https://github.com/meefs/ollm): No description
 - [meefs/optstop](https://github.com/meefs/optstop): No description
