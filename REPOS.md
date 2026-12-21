@@ -31,6 +31,7 @@
 - [meefs/OperatorGraph](https://github.com/meefs/OperatorGraph): Shape grammar base system and auto-tuner based on the operator graph idea
 - [meefs/PortPS5](https://github.com/meefs/PortPS5): Converts decrypted PS5 game dumps into native Windows executables via binary relinking, replacement system libraries, and Vulkan. No CPU emulation.
 - [meefs/RoguePlanet](https://github.com/meefs/RoguePlanet): RoguePlanet Windows Defender Vulnerability
+- [meefs/Shannon](https://github.com/meefs/Shannon): Shannon is a text-based algorithmic composition environment in the tradition of Common Music, Nyquist and Opusmodus including the Oberon based Kanon algorithmic composition language
 - [meefs/audio2midi](https://github.com/meefs/audio2midi): Self-hosted, open-source alternative to Mirelo Audio-to-MIDI: a VST3/AU plugin that turns audio into per-instrument MIDI, running MuScriptor locally.
 - [meefs/context-free](https://github.com/meefs/context-free): Context Free is a program that generates images from written instructions called a grammar. The program follows the instructions in a few seconds to create images that can contain millions of shapes.
 - [meefs/cryptominisat](https://github.com/meefs/cryptominisat): An advanced SAT solver
@@ -600,6 +601,7 @@
 - [meefs/cape](https://github.com/meefs/cape): Configurable Asset Privacy for Ethereum
 - [meefs/cuda-oxide](https://github.com/meefs/cuda-oxide): cuda-oxide is an experimental Rust-to-CUDA compiler that lets you write (SIMT) GPU kernels in safe(ish), idiomatic Rust. It compiles standard Rust code directly to PTX — no DSLs, no foreign language bindings, just Rust.
 - [meefs/diamond-io](https://github.com/meefs/diamond-io): Diamond iO implementation https://eprint.iacr.org/2025/236
+- [meefs/fframes](https://github.com/meefs/fframes): programmatic video rendering framework that is actually fast
 - [meefs/gambit](https://github.com/meefs/gambit): Using mutations to improve specs and test suites
 - [meefs/gpu-acceleration](https://github.com/meefs/gpu-acceleration): Explorations on mobile-first GPU acceleration, currently support MSM.
 - [meefs/halo2](https://github.com/meefs/halo2): The Halo2 zero-knowledge proving system
@@ -777,7 +779,7 @@
 - [meefs/scrolls](https://github.com/meefs/scrolls): No description
 - [meefs/servers](https://github.com/meefs/servers): Model Context Protocol Servers
 - [meefs/shaders](https://github.com/meefs/shaders): Zero-dependency canvas shaders that can be installed from npm or designed in Paper
-- [meefs/shannon](https://github.com/meefs/shannon): Fully autonomous AI hacker to find actual exploits in your web apps. Shannon has achieved a 96.15% success rate on the hint-free, source-aware XBOW Benchmark.
+- [meefs/shannon-keygraph](https://github.com/meefs/shannon-keygraph): Fully autonomous AI hacker to find actual exploits in your web apps. Shannon has achieved a 96.15% success rate on the hint-free, source-aware XBOW Benchmark.
 - [meefs/skia-wasm](https://github.com/meefs/skia-wasm): Skia Graphite as WebAssembly
 - [meefs/solana-app-kit](https://github.com/meefs/solana-app-kit): build solana apps under 15 mins
 - [meefs/solana-web3.js](https://github.com/meefs/solana-web3.js): Solana JavaScript SDK
