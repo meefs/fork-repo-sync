@@ -522,6 +522,7 @@
 - [meefs/osgameclones](https://github.com/meefs/osgameclones): Open Source Clones of Popular Games
 - [meefs/owasp-mastg](https://github.com/meefs/owasp-mastg): The Mobile Application Security Testing Guide (MASTG) is a comprehensive manual for mobile app security testing and reverse engineering. It describes the technical processes for verifying the controls listed in the OWASP Mobile Application Security Verification Standard (MASVS).
 - [meefs/pajaMAS](https://github.com/meefs/pajaMAS): Multi-agent system (MAS) hijacking demos
+- [meefs/papers-we-love](https://github.com/meefs/papers-we-love): Papers from the computer science community to read and discuss.
 - [meefs/perplexity-ai](https://github.com/meefs/perplexity-ai): Unofficial API Wrapper for Perplexity.ai + Account Generator with Web Interface
 - [meefs/picklescan](https://github.com/meefs/picklescan): Security scanner detecting Python Pickle files performing suspicious actions
 - [meefs/playscii](https://github.com/meefs/playscii): Fork of playscii
@@ -649,7 +650,6 @@
 - [meefs/ipranges](https://github.com/meefs/ipranges): 🔨 List all IP ranges from: Google (Cloud & GoogleBot), Bing (Bingbot), Amazon (AWS), Microsoft, Oracle (Cloud), GitHub, Facebook (Meta), OpenAI (GPTBot) and other with daily updates.
 - [meefs/ohmyzsh](https://github.com/meefs/ohmyzsh): 🙃   A delightful community-driven (with 2,300+ contributors) framework for managing your zsh configuration. Includes 300+ optional plugins (rails, git, macOS, hub, docker, homebrew, node, php, python, etc), 140+ themes to spice up your morning, and an auto-update tool so that makes it easy to keep up with the latest updates from the community.
 - [meefs/omarchy](https://github.com/meefs/omarchy): Beautiful, Modern & Opinionated Linux
-- [meefs/papers-we-love](https://github.com/meefs/papers-we-love): Papers from the computer science community to read and discuss.
 - [meefs/perf-tools](https://github.com/meefs/perf-tools): Performance analysis tools based on Linux perf_events (aka perf) and ftrace
 - [meefs/superpowers](https://github.com/meefs/superpowers): An agentic skills framework & software development methodology that works.
 - [meefs/the-bread-code](https://github.com/meefs/the-bread-code): Learn how to master the art of baking the programmer way.
