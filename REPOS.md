@@ -293,7 +293,6 @@
 - [meefs/llms-txt](https://github.com/meefs/llms-txt): The /llms.txt file, helping language models use your website
 - [meefs/medgemma](https://github.com/meefs/medgemma): No description
 - [meefs/nano-banana-hackathon-kit](https://github.com/meefs/nano-banana-hackathon-kit): 🍌 The official starter kit for the Nano Banana Hackathon. Clone this repo to get building fast!
-- [meefs/openai-cookbook](https://github.com/meefs/openai-cookbook): Examples and guides for using the OpenAI API
 - [meefs/prompt-eng-interactive-tutorial](https://github.com/meefs/prompt-eng-interactive-tutorial): Anthropic's Interactive Prompt Engineering Tutorial
 - [meefs/prompt-to-prompt](https://github.com/meefs/prompt-to-prompt): No description
 - [meefs/psgan](https://github.com/meefs/psgan): Periodic Spatial Generative Adversarial Networks 
@@ -518,6 +517,7 @@
 - [meefs/observer-patch-holography](https://github.com/meefs/observer-patch-holography): Observer Patch Holography (OPH): a formal, rigorous mathematical description of a Universe that creates itself without violating consistency. Observers are fundamental, objective reality is the quotient of intersubjective agreement.
 - [meefs/ofac-naughtylist](https://github.com/meefs/ofac-naughtylist): Free-range, organic, locally-sourced sanctions data. OFAC's naughty list, parsed daily so you don't have to pay providers.
 - [meefs/ollm](https://github.com/meefs/ollm): No description
+- [meefs/openai-cookbook](https://github.com/meefs/openai-cookbook): Examples and guides for using the OpenAI API
 - [meefs/optstop](https://github.com/meefs/optstop): No description
 - [meefs/osgameclones](https://github.com/meefs/osgameclones): Open Source Clones of Popular Games
 - [meefs/owasp-mastg](https://github.com/meefs/owasp-mastg): The Mobile Application Security Testing Guide (MASTG) is a comprehensive manual for mobile app security testing and reverse engineering. It describes the technical processes for verifying the controls listed in the OWASP Mobile Application Security Verification Standard (MASVS).
