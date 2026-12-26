@@ -79,7 +79,6 @@
 - [meefs/hound](https://github.com/meefs/hound): Hound is a simple and light tool for information gathering and capture exact GPS coordinates
 - [meefs/packgod](https://github.com/meefs/packgod): Repository for a packgod roast generator im developing
 - [meefs/skills-github-pages](https://github.com/meefs/skills-github-pages): My clone repository
-- [meefs/wstg](https://github.com/meefs/wstg): The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.
 
 ## Clojure
 - [meefs/birdsong-as-code](https://github.com/meefs/birdsong-as-code): Exploring the music theory of birdsong
@@ -243,6 +242,7 @@
 - [meefs/unglitch](https://github.com/meefs/unglitch): some of my projects (2018-2025), previously hosted on glitch.com
 - [meefs/watershed-wednesday](https://github.com/meefs/watershed-wednesday): October 2026 security operations field guide: 27 incidents, authoritative sources, and practical response guidance.
 - [meefs/windfoil](https://github.com/meefs/windfoil): an algorithm for computing winding & anti-aliasing of 2D vector shapes
+- [meefs/wstg](https://github.com/meefs/wstg): The Web Security Testing Guide is a comprehensive Open Source guide to testing the security of web applications and web services.
 - [meefs/www-project-artificial-intelligence-vulnerability-scoring-system](https://github.com/meefs/www-project-artificial-intelligence-vulnerability-scoring-system): OWASP Foundation web repository
 - [meefs/zk-learning-group](https://github.com/meefs/zk-learning-group): No description
 
