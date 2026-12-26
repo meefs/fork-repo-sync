@@ -303,6 +303,7 @@
 
 ## Lean
 - [meefs/NoCompiler](https://github.com/meefs/NoCompiler): Not Only Compiler. A typed assembly framework for machine-code generation, optimization, and formal verification in Lean 4.
+- [meefs/binary-jolt](https://github.com/meefs/binary-jolt): No description
 - [meefs/formal-math](https://github.com/meefs/formal-math): No description
 - [meefs/lean4](https://github.com/meefs/lean4): Lean 4 programming language and theorem prover
 - [meefs/longfellow-zk](https://github.com/meefs/longfellow-zk): Implementation of the Google Zero-Knowledge library for Identity Protocols.
@@ -595,7 +596,6 @@
 - [meefs/STOK-CORE](https://github.com/meefs/STOK-CORE):  STOK-Core implements State-Time Option Kernels end-to-end: a reinforcement learning   toolkit modeling goal/constraint termination distributions for compositional planning.   It pairs Burn-backed GPU acceleration with Task MDP solvers, Chapman-Kolmogorov   composition, and factorized prediction kernels so hierarchical planners remain   modular.
 - [meefs/ZeroOS](https://github.com/meefs/ZeroOS): ZeroOS: A Universal Modular Library OS for zkVMs
 - [meefs/baml](https://github.com/meefs/baml): The AI framework that adds the engineering to prompt engineering (Python/TS/Ruby/Java/C#/Rust/Go compatible)
-- [meefs/binary-jolt](https://github.com/meefs/binary-jolt): No description
 - [meefs/bitcoinphone](https://github.com/meefs/bitcoinphone): Voice over the BitcoinSV protocol (made for CoinGeek 2021)
 - [meefs/brush](https://github.com/meefs/brush): 3D Reconstruction for all
 - [meefs/c2c2pa](https://github.com/meefs/c2c2pa): Shows how to call the c2pa-rs sdk from an application written in C
