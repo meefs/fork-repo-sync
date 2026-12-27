@@ -604,6 +604,7 @@
 - [meefs/diamond-io](https://github.com/meefs/diamond-io): Diamond iO implementation https://eprint.iacr.org/2025/236
 - [meefs/fframes](https://github.com/meefs/fframes): programmatic video rendering framework that is actually fast
 - [meefs/gambit](https://github.com/meefs/gambit): Using mutations to improve specs and test suites
+- [meefs/gizmo](https://github.com/meefs/gizmo): Ensoniq Fizmo emulation
 - [meefs/gpu-acceleration](https://github.com/meefs/gpu-acceleration): Explorations on mobile-first GPU acceleration, currently support MSM.
 - [meefs/halo2](https://github.com/meefs/halo2): The Halo2 zero-knowledge proving system
 - [meefs/hexcap](https://github.com/meefs/hexcap): A TUI packet capture tool with libpcap and hexyl-style hex dump.
