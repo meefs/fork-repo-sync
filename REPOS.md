@@ -536,6 +536,7 @@
 - [meefs/public-apis](https://github.com/meefs/public-apis): A collective list of free APIs
 - [meefs/pushing-creation](https://github.com/meefs/pushing-creation): Cinematic prompt methodology for AI image and video generation. Install into Claude Code, author director-grade style packs and storyboards from your reference images. Output is markdown, drop-in compatible with PUSHING FRAMES.
 - [meefs/raptor](https://github.com/meefs/raptor): Raptor turns Claude Code into a general-purpose AI offensive/defensive security agent. By using Claude.md and creating rules, sub-agents, and skills, and orchestrating security tool usage, we configure the agent for adversarial thinking, and perform research or attack/defense operations.
+- [meefs/sam3_3d_blender53_splat](https://github.com/meefs/sam3_3d_blender53_splat): Blender addon to segment splats using SAM3 via ComfyUI
 - [meefs/sam3](https://github.com/meefs/sam3): The repository provides code for running inference and finetuning with the Meta Segment Anything Model 3 (SAM 3), links for downloading the trained model checkpoints, and example notebooks that show how to use the model.
 - [meefs/samuel](https://github.com/meefs/samuel): A silly speech model - Pink Trombone automated
 - [meefs/sandbox_escape_bench](https://github.com/meefs/sandbox_escape_bench): No description
