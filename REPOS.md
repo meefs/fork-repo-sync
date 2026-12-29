@@ -162,6 +162,7 @@
 - [meefs/awesome-compose](https://github.com/meefs/awesome-compose): Awesome Docker Compose samples
 - [meefs/cipher-museum](https://github.com/meefs/cipher-museum): Cipher Museum is an open-source, interactive cryptography-history museum where visitors learn ciphers by using them, attacking them, and seeing how each failure shaped modern security.
 - [meefs/cloud_haiku](https://github.com/meefs/cloud_haiku): Community-made poetry about infrastructure
+- [meefs/codec-music](https://github.com/meefs/codec-music): Codec music: tiny audio files with no recording inside. Like JPEG XL art, but for sound.
 - [meefs/cve](https://github.com/meefs/cve): Gather and update all available and newest CVEs with their PoC.
 - [meefs/docs](https://github.com/meefs/docs): documentation for content creation
 - [meefs/dotgov-data](https://github.com/meefs/dotgov-data): Official list of .gov domains
