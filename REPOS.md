@@ -38,6 +38,7 @@
 - [meefs/dawn](https://github.com/meefs/dawn): Native WebGPU implementation. Mirror of https://dawn.googlesource.com/dawn. File bugs here: https://crbug.com/dawn/new
 - [meefs/depth-anything.cpp](https://github.com/meefs/depth-anything.cpp): A from-scratch C++17/ggml port of Depth Anything 3 (ByteDance)
 - [meefs/dusk-audio-plugins](https://github.com/meefs/dusk-audio-plugins): All of my plugins
+- [meefs/feathers](https://github.com/meefs/feathers): A CLAP synthesizer and effects rack with a deep, open modulation system
 - [meefs/gearmulator](https://github.com/meefs/gearmulator): Emulation of classic VA synths of the late 90s/2000s that are based on Motorola 56300 family DSPs
 - [meefs/geiss](https://github.com/meefs/geiss): The Geiss screensaver and Winamp music visualization plug-in
 - [meefs/ggml](https://github.com/meefs/ggml): Tensor library for machine learning
