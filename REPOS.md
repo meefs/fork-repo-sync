@@ -91,6 +91,7 @@
 - [meefs/KUVA](https://github.com/meefs/KUVA): KUVA: Graphcut textures
 - [meefs/PS5_kldload](https://github.com/meefs/PS5_kldload): A PlayStation 5 Kernel module loader inspired on FreeBSD's "kldload"
 - [meefs/bcc](https://github.com/meefs/bcc): BCC - Tools for BPF-based Linux IO analysis, networking, monitoring, and more
+- [meefs/bloodshot](https://github.com/meefs/bloodshot): A code-first film studio written in Blood
 - [meefs/box3d](https://github.com/meefs/box3d): Box3D is a 3D physics engine for games
 - [meefs/cntools](https://github.com/meefs/cntools): Incomplete-ish C "libraries"
 - [meefs/colibri](https://github.com/meefs/colibri): Run GLM-5.2 (744B MoE) on a 25GB-RAM consumer machine — pure C, zero deps, experts streamed from disk. Tiny engine, immense model. 🐦
