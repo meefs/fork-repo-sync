@@ -628,6 +628,7 @@
 - [meefs/pumpfun-source](https://github.com/meefs/pumpfun-source): Pump.fun deployment evidence and byte-exact reconstruction research (incomplete)
 - [meefs/pyxel](https://github.com/meefs/pyxel): A retro game engine for Python
 - [meefs/ralph-os](https://github.com/meefs/ralph-os): A vibe-coded toy operating system - x86-64, co-op multitasking, no memory protection, written in Rust
+- [meefs/rekord-ripper](https://github.com/meefs/rekord-ripper): Recordbox analysis utilities
 - [meefs/ripgrep](https://github.com/meefs/ripgrep): ripgrep recursively searches directories for a regex pattern while respecting your gitignore
 - [meefs/rvm](https://github.com/meefs/rvm): RVM — The Virtual Machine Built for the Agentic Age, in Rust.
 - [meefs/sendme](https://github.com/meefs/sendme): A tool to send files and directories, based on iroh
