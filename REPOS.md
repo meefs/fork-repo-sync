@@ -643,6 +643,7 @@
 - [meefs/tokei](https://github.com/meefs/tokei): Count your code, quickly.
 - [meefs/ttl](https://github.com/meefs/ttl): Fast, modern traceroute with real-time TUI, per-hop stats, ASN/geo lookup, ECMP detection, and MPLS label parsing. A better mtr.
 - [meefs/turbovec](https://github.com/meefs/turbovec): A vector index built on TurboQuant, written in Rust with Python bindings
+- [meefs/vxt](https://github.com/meefs/vxt): Roland V-Synth emulator that runs original OS
 - [meefs/world-id-protocol](https://github.com/meefs/world-id-protocol): Main components and documentation for the World ID Protocol.
 - [meefs/wreq](https://github.com/meefs/wreq): An ergonomic Rust HTTP Client with TLS fingerprint
 - [meefs/zinc-plus](https://github.com/meefs/zinc-plus): Zinc+ is a performance-oriented SNARK framework designed to handle computations across multiple mathematical domains without the "witness inflation" overhead typical of traditional arithmetization.
