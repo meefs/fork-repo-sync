@@ -91,6 +91,7 @@
 - [meefs/KUVA](https://github.com/meefs/KUVA): KUVA: Graphcut textures
 - [meefs/PS5_kldload](https://github.com/meefs/PS5_kldload): A PlayStation 5 Kernel module loader inspired on FreeBSD's "kldload"
 - [meefs/bcc](https://github.com/meefs/bcc): BCC - Tools for BPF-based Linux IO analysis, networking, monitoring, and more
+- [meefs/blooddesk](https://github.com/meefs/blooddesk): Ultra-fast, memory-safe AnyDesk/RustDesk reimagined in Blood: 1.2 MB single binary, 5.4 MiB RAM, 64x64 dirty-tile codec, unified hbbs+hbbr server, formal pkg/verify proofs, and zero-install 60 FPS browser viewer.
 - [meefs/bloodshot](https://github.com/meefs/bloodshot): A code-first film studio written in Blood
 - [meefs/box3d](https://github.com/meefs/box3d): Box3D is a 3D physics engine for games
 - [meefs/cntools](https://github.com/meefs/cntools): Incomplete-ish C "libraries"
@@ -453,6 +454,7 @@
 - [meefs/bulk-whois](https://github.com/meefs/bulk-whois): This Python script performs bulk Whois lookups for both hostnames and IP addresses, providing information such as IP address, ASN (Autonomous System Number), AS Name, and associated country
 - [meefs/cadence](https://github.com/meefs/cadence): Decentralized neural networks that learn through symmetry breaking. No backprop, no frozen weights, modelled on biology.
 - [meefs/cairn](https://github.com/meefs/cairn): Open-source Governance, Risk and Compliance (GRC) platform.  Manage your organisation's security posture, track compliance with regulatory frameworks (ISO 27001, GDPR, NIS2, ...), and run structured risk assessments (ISO 27005, EBIOS RM) - all from a single, self-hosted application.
+- [meefs/chessboardfont](https://github.com/meefs/chessboardfont): No description
 - [meefs/cinematic-gaussians](https://github.com/meefs/cinematic-gaussians): Code for our paper "Application of 3D Gaussian Splatting for Cinematic Anatomy on Consumer Class Devices"
 - [meefs/claimbuster-spotter](https://github.com/meefs/claimbuster-spotter): Adversarial Training on Transformer Networks to discover check-worthy factual claims
 - [meefs/claude-ads](https://github.com/meefs/claude-ads): Comprehensive paid advertising audit & optimization skill for Claude Code. 250+ checks across Google, Meta, YouTube, LinkedIn, TikTok, Microsoft & Apple Ads with weighted scoring, parallel agents, industry templates, and AI creative generation.
@@ -577,6 +579,7 @@
 - [meefs/video-use](https://github.com/meefs/video-use): Edit videos with coding agents
 - [meefs/web3-security-resources](https://github.com/meefs/web3-security-resources): Curated Web3 security learning hub for smart contract auditors and protocol teams: roadmaps, audit tools, public reports, fuzzing, formal verification, AI-assisted workflows, offchain security, incident response, and launch checklists.
 - [meefs/weirdmp4](https://github.com/meefs/weirdmp4): stories260K LLM and Conway's Game of Life compiled into pure H.264 Main Profile B-frame prediction
+- [meefs/wet-pixels](https://github.com/meefs/wet-pixels): Pixel art, solved. With dynamic lighting. An AI agent skill and Python toolkit for any game engine, with real-time 3D lighting and weather in Godot.
 - [meefs/whisper_leak](https://github.com/meefs/whisper_leak): No description
 - [meefs/whisperbymeefs](https://github.com/meefs/whisperbymeefs): Robust Speech Recognition via Large-Scale Weak Supervision
 - [meefs/wintermute-hyperliquid-analysis](https://github.com/meefs/wintermute-hyperliquid-analysis): Wintermute Hyperliquid quoting strategy analysis
