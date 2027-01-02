@@ -98,6 +98,7 @@
 - [meefs/colibri](https://github.com/meefs/colibri): Run GLM-5.2 (744B MoE) on a 25GB-RAM consumer machine — pure C, zero deps, experts streamed from disk. Tiny engine, immense model. 🐦
 - [meefs/cooja-ng](https://github.com/meefs/cooja-ng): Next generation of  Cooja and Mspsim
 - [meefs/cve-2024-6387-poc](https://github.com/meefs/cve-2024-6387-poc): a signal handler race condition in OpenSSH's server (sshd)
+- [meefs/dripsynth](https://github.com/meefs/dripsynth): No description
 - [meefs/ffglitch-core](https://github.com/meefs/ffglitch-core): FFglitch - FFmpeg fork for glitching
 - [meefs/httpd](https://github.com/meefs/httpd): Mirror of Apache HTTP Server. Issues: http://issues.apache.org
 - [meefs/iris.c](https://github.com/meefs/iris.c): Flux 2 image generation model pure C inference
@@ -604,6 +605,7 @@
 - [meefs/SPACE](https://github.com/meefs/SPACE): Sandboxed Platform for Agentic Code Execution: pluggable-runtime sandboxes for running agent and user code in isolation.
 - [meefs/STOK-CORE](https://github.com/meefs/STOK-CORE):  STOK-Core implements State-Time Option Kernels end-to-end: a reinforcement learning   toolkit modeling goal/constraint termination distributions for compositional planning.   It pairs Burn-backed GPU acceleration with Task MDP solvers, Chapman-Kolmogorov   composition, and factorized prediction kernels so hierarchical planners remain   modular.
 - [meefs/ZeroOS](https://github.com/meefs/ZeroOS): ZeroOS: A Universal Modular Library OS for zkVMs
+- [meefs/array](https://github.com/meefs/array): Real-time polyadic multi-cursor resynthesis, physical waveguide, and dual-stream spectral processor plugin
 - [meefs/baml](https://github.com/meefs/baml): The AI framework that adds the engineering to prompt engineering (Python/TS/Ruby/Java/C#/Rust/Go compatible)
 - [meefs/bitcoinphone](https://github.com/meefs/bitcoinphone): Voice over the BitcoinSV protocol (made for CoinGeek 2021)
 - [meefs/brush](https://github.com/meefs/brush): 3D Reconstruction for all
